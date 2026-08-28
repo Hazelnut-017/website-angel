@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Amphibia Fan Page 🐸</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Georgia, "Times New Roman", serif;
+            color: #333;
+
+            background: linear-gradient(
+                135deg,
+                #70d6ff,
+                #80ed99,
+                #fff275
+            );
+        }
+
+        /* HEADER */
+        header {
+            text-align: center;
+            padding: 45px 20px;
+
+            background: linear-gradient(
+                135deg,
+                #ff6b6b,
+                #ffb347,
+                #69db7c,
+                #4dabf7
+            );
+
+            color: white;
+            border-bottom: 8px solid #583c87;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 50px;
+            text-shadow: 3px 3px #583c87;
+        }
+
+        header p {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        /* PAGE */
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 30px auto;
+        }
+
+        /* CARDS */
+        .card {
+            background: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 25px;
+
+            box-shadow:
+                0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        h2 {
+            text-align: center;
+            color: #603f91;
+            font-size: 32px;
+        }
+
+        /* MAIN IMAGE */
+        .main-image {
+            display: block;
+            width: 100%;
+            max-width: 700px;
+            margin: 20px auto;
+
+            border-radius: 20px;
+            border: 7px solid #ffd43b;
+
+            box-shadow:
+                0 8px 15px rgba(0, 0, 0, 0.25);
+        }
+
+        /* EPISODES */
+        .episodes {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(230px, 1fr));
+            gap: 20px;
+        }
+
+        .episode {
+            padding: 20px;
+            border-radius: 20px;
+            border: 4px solid white;
+
+            box-shadow:
+                0 5px 12px rgba(0, 0, 0, 0.15);
+
+            transition: 0.3s;
+        }
+
+        .episode:hover {
+            transform: translateY(-6px);
+        }
+
+        .episode:nth-child(1) {
+            background: #ffb3ba;
+        }
+
+        .episode:nth-child(2) {
+            background: #ffe08a;
+        }
+
+        .episode:nth-child(3) {
+            background: #b5ead7;
+        }
+
+        .episode:nth-child(4) {
+            background: #bde0fe;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 12px 18px;
+            margin-top: 10px;
+
+            background: #ff4d5a;
+            color: white;
+
+            text-decoration: none;
+            font-weight: bold;
+
+            border: none;
+            border-radius: 25px;
+
+            cursor: pointer;
+
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: #7038a8;
+            transform: scale(1.05);
+        }
+
+        /* FUN FACTS */
+        .facts {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .fact {
+            padding: 20px;
+            border-radius: 20px;
+            border: 4px solid white;
+
+            box-shadow:
+                0 5px 12px rgba(0, 0, 0, 0.12);
+        }
+
+        .fact:nth-child(1) {
+            background: #ffb3ba;
+        }
+
+        .fact:nth-child(2) {
+            background: #ffe082;
+        }
+
+        .fact:nth-child(3) {
+            background: #a5d6a7;
+        }
+
+        .fact:nth-child(4) {
+            background: #81d4fa;
+        }
+
+        /* CHARACTERS */
+        .characters {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(230px, 1fr));
+            gap: 20px;
+        }
+
+        .character {
+            padding: 20px;
+            border-radius: 20px;
+
+            border: 5px solid white;
+
+            text-align: center;
+
+            box-shadow:
+                0 6px 14px rgba(0, 0, 0, 0.15);
+
+            transition: 0.3s;
+        }
+
+        .character:hover {
+            transform: translateY(-8px);
+        }
+
+        .character:nth-child(1) {
+            background: #ff9aa2;
+        }
+
+        .character:nth-child(2) {
+            background: #b5ead7;
+        }
+
+        .character:nth-child(3) {
+            background: #ffdac1;
+        }
+
+        .character:nth-child(4) {
+            background: #c7ceea;
+        }
+
+        .character:nth-child(5) {
+            background: #f8b195;
+        }
+
+        .character:nth-child(6) {
+            background: #a8e6cf;
+        }
+
+        .character:nth-child(7) {
+            background: #ffd3b6;
+        }
+
+        .character:nth-child(8) {
+            background: #dcedc1;
+        }
+
+        .character:nth-child(9) {
+            background: #a2d5f2;
+        }
+
+        .character:nth-child(10) {
+            background: #ffaaa5;
+        }
+
+        .character:nth-child(11) {
+            background: #fff59d;
+        }
+
+        .character:nth-child(12) {
+            background: #ce93d8;
+        }
+
+        .character:nth-child(13) {
+            background: #80cbc4;
+        }
+
+        .character:nth-child(14) {
+            background: #90caf9;
+        }
+
+        .character:nth-child(15) {
+            background: #ffcc80;
+        }
+
+        .character:nth-child(16) {
+            background: #ef9a9a;
+        }
+
+        /* CHARACTER IMAGE */
+        .character img {
+            width: 100%;
+            height: 180px;
+
+            object-fit: cover;
+
+            border-radius: 15px;
+            border: 4px solid white;
+
+            margin-bottom: 10px;
+        }
+
+        /* HIDDEN CHARACTER INFO */
+        .character-info {
+            display: none;
+
+            margin-top: 15px;
+            padding: 15px;
+
+            background: rgba(255, 255, 255, 0.7);
+
+            border-radius: 15px;
+        }
+
+        .character-info img {
+            height: 200px;
+            object-fit: contain;
+            background: white;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+
+            padding: 25px;
+
+            background: #583c87;
+
+            color: white;
+
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        /* PHONE */
+        @media (max-width: 600px) {
+
+            header h1 {
+                font-size: 35px;
+            }
+
+            .container {
+                width: 94%;
+            }
+
+            .card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <h1>🐸 Welcome to Amphibia! 🌿</h1>
+
+        <p>
+            ✨ Explore frogs, adventures, characters and more! ✨
+        </p>
+
+    </header>
+
+
+    <main class="container">
+
+
+        <!-- ABOUT -->
+
+        <section class="card">
+
+            <h2>🌎 About Amphibia</h2>
+
+            <p>
+                Welcome to the amazing world of
+                <strong>Amphibia!</strong>
+            </p>
+
+            <p>
+                Follow Anne Boonchuy as she discovers a strange world
+                filled with frogs, newts, toads, giant bugs and
+                incredible adventures.
+            </p>
+
+            <img
+                class="main-image"
+                src="amphibia.jpeg"
+                alt="Amphibia"
+            >
+
+        </section>
+
+
+        <!-- EPISODES -->
+
+        <section class="card">
+
+            <h2>📺 Episodes</h2>
+
+            <div class="episodes">
+
+
+                <article class="episode">
+
+                    <h3>🐸 Pilot</h3>
+
+                    <p>
+                        Anne arrives in Amphibia and meets
+                        the Plantar family.
+                    </p>
+
+                    <a
+                        class="button"
+                        href="https://www.youtube.com/watch?v=XX3uta-AuEg"
+                        target="_blank"
+                    >
+                        ▶ Watch
+                    </a>
+
+                </article>
+
+
+                <article class="episode">
+
+                    <h3>🌱 Hop Luck</h3>
+
+                    <p>
+                        Anne begins getting used to her
+                        strange new home.
+                    </p>
+
+                </article>
+
+
+                <article class="episode">
+
+                    <h3>⭐ Reunion</h3>
+
+                    <p>
+                        Anne's story gets more serious as
+                        friendships are tested.
+                    </p>
+
+                </article>
+
+
+                <article class="episode">
+
+                    <h3>🌌 True Colors</h3>
+
+                    <p>
+                        A huge adventure changes everything
+                        for Anne, Sasha and Marcy.
+                    </p>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- FUN FACTS -->
+
+        <section class="card">
+
+            <h2>🤓 Fun Facts</h2>
+
+            <div class="facts">
+
+
+                <div class="fact">
+
+                    <h3>🐸 Frogs!</h3>
+
+                    <p>
+                        Amphibia has tons of frog-inspired
+                        characters and creatures.
+                    </p>
+
+                </div>
+
+
+                <div class="fact">
+
+                    <h3>🌎 Another World</h3>
+
+                    <p>
+                        Anne is transported from Earth into
+                        the mysterious world of Amphibia.
+                    </p>
+
+                </div>
+
+
+                <div class="fact">
+
+                    <h3>👭 Best Friends</h3>
+
+                    <p>
+                        Anne, Sasha and Marcy have been friends
+                        since they were young.
+                    </p>
+
+                </div>
+
+
+                <div class="fact">
+
+                    <h3>🐌 Bessie</h3>
+
+                    <p>
+                        Bessie is the Plantar family's giant
+                        snail.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- CHARACTERS -->
+
+        <section class="card">
+
+            <h2>🌟 Characters</h2>
+
+            <p style="text-align: center;">
+                Click a character to learn more! 👇
+            </p>
+
+
+            <div class="characters">
+
+
+                <!-- ANNE -->
+
+                <div class="character">
+
+                    <img
+                        src="amphibia_anne_boonchuy_by_bigonezhau_wu31_dfb1q8w-414w-2x.jpg"
+                        alt="Anne Boonchuy"
+                    >
+
+                    <h3>👧 Anne Boonchuy</h3>
+
+                    <button
+                        class="button"
+                        onclick="toggleCharacter('anneInfo')"
+                    >
+                        🔍 Learn More
+                    </button>
+
+                    <div
+                        class="character-info"
+                        id="anneInfo"
+                    >
+
+                        <p>
+                            Anne is a teenager from Earth who
+                            gets transported to Amphibia.
+                        </p>
+
+                        <p>
+                            ⭐ Brave • Funny • Adventurous
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SPRIG -->
+
+                <div class="character">
+
+                    <img
+                        src="spirg.jpg"
+                        alt="Sprig Plantar"
+                    >
+
+                    <h3>🐸 Sprig Plantar</h3>
+
+                    <button
+                        class="button"
+                        onclick="toggleCharacter('sprigInfo')"
+                    >
+                        🔍 Learn More
+                    </button>
+
+                    <div
+                        class="character-info"
+                        id="sprigInfo"
+                    >
+
+                        <p>
+                            Sprig is Anne's energetic frog
+                            friend who loves adventure.
+                        </p>
+
+                        <p>
+                            ⭐ Energetic • Curious • Brave
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- POLLY -->
+
+                <div class="character">
+
+                    <img
+                        src="poly.webp"
+                        alt="Polly Plantar"
+                    >
+
+                    <h3>🐸 Polly Plantar</h3>
+
+                    <button
+                        class="button"
+                        onclick="toggleCharacter('pollyInfo')"
+                    >
+                        🔍 Learn More
+                    </button>
+
+                    <div
+                        class="character-info"
+                        id="pollyInfo"
+                    >
+
+                        <p>
+                            Polly is the youngest Plantar and
+                            is not afraid of danger!
+                        </p>
+
+                        <p>
+                            ⭐ Fearless • Wild • Funny
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- HOP POP -->
+
+                <div class="character">
+
+                    <img
+                        src="hoppie.webp"
+                        alt="Hop Pop"
+                    >
+
+                    <h3>🐸 Hop Pop</h3>
+
+                    <button
+                        class="button"
+                        onclick="toggleCharacter('hopPopInfo')"
+                    >
+                        🔍 Learn More
+                    </button>
+
+                    <div
+                        class="character-info"
+                        id="hopPopInfo"
+                    >
+
+                        <p>
+                            Hop Pop is the protective head of
+                            the Plantar family.
+                        </p>
+
+                        <p>
+                            ⭐ Protective • Funny • Dramatic
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SASHA -->
+
+                <div class="character">
+
+                    <img
+                        src="sasha.webp"
+                        alt="Sasha Waybright"
+                    >
+
+                    <h3>💙 Sasha Waybright</h3>
+
+                    <button
+                        class="button"
+                        onclick="toggleCharacter('sashaInfo')"
+                    >
+                        🔍 Learn More
+                    </button>
+
+                    <div
+                        class="character-info"
+                        id="sashaInfo"
+                    >
+
+                        <p>
+                            Sasha is Anne's confident and
+                            determined childhood friend.
+                        </p>
+
+                        <p>
+                            ⭐ Strong • Confident • Determined
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- MARCY -->
+
+                <div class="character">
+
+                    <img
+                        src="Marcy-Wu-Amphibia-1536x1332.webp"
+                        alt="Marcy Wu"
+                    >
+
+                    <h3>💚 Marcy Wu</h3>
+
+                    <button
+                        class="button"
+                        onclick="toggleCharacter('marcyInfo')"
+                    >
+                        🔍 Learn More
+                    </button>
+
+                    <div
+                        class="character-info"
+                        id="marcyInfo"
+                    >
+
+                        <p>
+                            Marcy is Anne's clever friend who
+                            loves games and adventure.
+                        </p>
+
+                        <p>
+                            ⭐ Smart • Curious • Gamer
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- GRIME -->
+
+                <div class="character">
+
+                    <img
+                        src="grime.jpg"
+                        alt="Captain Grime"
+                    >
+
+                    <h3>🐸 Captain Grime</h3>
+
+                    <button
+                        class="button"
+                        onclick="toggleCharacter('grimeInfo')"
+                    >
+                        🔍 Learn More
+                    </button>
+
+                    <div
+                        class="character-info"
+                        id="grimeInfo"
+                    >
+
+                        <p>
+                            Captain Grime is a powerful toad
+                            commander.
+                        </p>
+
+                        <p>
+                            ⭐ Tough • Leader • Warrior
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ANDRIAS -->
+
+                <div class="character">
+
+                    <img
+                        src="and.jpg"
+                        alt="King Andrias"
+                    >
+
+                    <h3>👑 King Andrias</h3>
+
+                    <button
+                        class="button"
+                        onclick="toggleCharacter('andriasInfo')"
+                    >
+                        🔍 Learn More
+                    </button>
+
+                    <div
+                        class="character-info"
+                        id="andriasInfo"
+                    >
+
+                        <p>
+                            King Andrias is the enormous king
+                            of Amphibia.
+                        </p>
+
+                        <p>
+                            ⭐ Powerful • Intelligent • Mysterious
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        🐸🌿 Made with 💚 for Amphibia fans! 🌿🐸
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        function toggleCharacter(id) {
+
+            const info = document.getElementById(id);
+
+            if (info.style.display === "block") {
+
+                info.style.display = "none";
+
+            } else {
+
+                info.style.display = "block";
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>
